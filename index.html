@@ -29,9 +29,9 @@
 
   <!-- SEO Metadata -->
   <title>Open AGI Stack - Semantics | Four Planes &amp; Continuous Feedback Loop</title>
-  <meta name="description" content="Explore Open AGI Stack Semantics: The 4-plane enterprise AI architecture (Agent Plane, Policy Plane, Facts Plane, Meaning Plane) with continuous feedback loop. Deterministic SHACL validation, PROV-O audit receipts, and human-governed semantic intelligence.">
+  <meta name="description" content="Explore Open AGI Stack Semantics: The 4-plane enterprise AI architecture (Meaning Plane, Facts Plane, Policy Plane, Agent Plane) with continuous feedback loop. Deterministic SHACL validation, PROV-O audit receipts, and human-governed semantic intelligence.">
   <meta name="author" content="Dr. Amit Puri">
-  <meta name="keywords" content="Artificial Intelligence, Generative AI, Amit Puri, Open AGI Stack, Semantics, Semantic Intelligence, Four Planes, Agent Plane, Policy Plane, Facts Plane, Meaning Plane, SHACL Validator, PROV-O, ABox, TBox, Continuous Feedback Loop, LLM Grounding, AI Architecture, Artificial General Intelligence, Your Codes Reflect">
+  <meta name="keywords" content="Artificial Intelligence, Generative AI, Amit Puri, Open AGI Stack, Semantics, Semantic Intelligence, Four Planes, Meaning Plane, Facts Plane, Policy Plane, Agent Plane, SHACL Validator, PROV-O, ABox, TBox, Continuous Feedback Loop, LLM Grounding, AI Architecture, Artificial General Intelligence, Your Codes Reflect">
   <link rel="canonical" href="https://openagistack-org.github.io/">
 
   <!-- Privacy and Security Headers -->
@@ -99,7 +99,7 @@
         "@type": "TechArticle",
         "@id": "https://openagistack-org.github.io/#semantics-architecture",
         "headline": "Open AGI Stack Semantics : Four Planes & Continuous Feedback Loop",
-        "description": "Enterprise AI architecture defining Agent Plane, Policy Plane, Facts Plane, and Meaning Plane with deterministic validation gates and continuous feedback.",
+        "description": "Enterprise AI architecture defining Meaning Plane, Facts Plane, Policy Plane, and Agent Plane with deterministic validation gates and continuous feedback.",
         "author": {
           "@type": "Person",
           "name": "Dr. Amit Puri"
@@ -1205,54 +1205,7 @@
 
     const CONCEPTS = [
       {
-        id: "agent", n: 1, title: "Agent Plane", tag: "Grounding & execution", short: "Where agents converse and act: grounding, context and plan checks.",
-        def: "The runtime interface where enterprise AI agents converse and execute. It brokers context, resolves concepts, validates plans, and closes the loop by feeding failures back into draft change sets.",
-        where: "The top of the stack. It reads governed meaning, validated facts and policy, and sends failures back down the feedback loop.",
-        cap: "Five services take an agent from a user question to a grounded, checked action.",
-        cols: 2, blocks: [
-          ["Resolution Service (lexical + vector)", "Resolves what a user or agent says to the governed concepts it refers to, combining lexical and vector matching."],
-          ["Context Broker & Token Budgeter", "Brokers the context an agent receives and keeps it within a token budget."],
-          ["Grounding (evidence & plan checks)", "Checks that evidence supports an answer and that a proposed plan holds up before the agent acts."],
-          ["API Gateway, SPARQL & MCP endpoints", "The entry points through which agents and applications reach the stack."],
-          ["Continuous Feedback Backlog", "Collects failures and unmapped queries and returns them as draft change sets. See the feedback loop."]
-        ],
-        notes: [{ h: "Key Services", cls: "do", items: ["Resolution Service (lexical + vector)", "Context Broker & Token Budgeter", "Grounding (evidence & plan checks)", "API Gateway, SPARQL & MCP endpoints", "Continuous Feedback Backlog"] }]
-      },
-      {
-        id: "policy", n: 2, title: "Policy Plane", tag: "Security & audit", short: "Access control, regulatory boundaries, immutable logging.",
-        def: "Fine-grained security, regulatory boundaries and immutable execution logging. It ensures agents only touch authorized slices of data and generates tamper-proof PROV-O audit receipts.",
-        where: "Between the Agent Plane and the Facts Plane. Every read, write and inference is bounded by policy.",
-        cap: "Four services decide what an agent may touch and record everything it does.",
-        cols: 2, blocks: [
-          ["Policy & Access Service (RBAC / ABAC)", "Role- and attribute-based access control that limits agents to authorized slices of data."],
-          ["Semantic Labels & Security Bundles", "Labels attached to meaning and data, grouped into bundles that policy can enforce."],
-          ["Action Layer & Real-time Action Log", "The layer through which agents act, with each action logged as it happens."],
-          ["Audit & PROV-O Receipt Service", "Produces tamper-proof PROV-O audit receipts for reads, writes and inferences."]
-        ],
-        notes: [
-          { h: "Key Services", cls: "do", items: ["Policy & Access Service (RBAC / ABAC)", "Semantic Labels & Security Bundles", "Action Layer & Real-time Action Log", "Audit & PROV-O Receipt Service"] },
-          { h: "Core Principle: Security & Audit", items: ["Every read, write and inference is bounded by policy and leaves an immutable PROV-O receipt."] }
-        ]
-      },
-      {
-        id: "facts", n: 3, title: "Facts Plane", tag: "Fast, validated", short: "High-throughput ingestion, gate-checked with SHACL.",
-        def: "The high-throughput operational ingestion pipeline. Raw enterprise data is mapped into instances (ABox), materialized, and gate-checked with SHACL schemas before receiving audit stamps.",
-        where: "Below the Policy Plane and above the Meaning Plane. It holds operational data that is validated against governed meaning.",
-        cap: "Five services take raw data to validated, audit-stamped instances.",
-        cols: 2, blocks: [
-          ["Mapping & Ingestion Service", "Maps raw enterprise data into instances (ABox)."],
-          ["ABox Instance Store (asserted & inferred)", "Stores both asserted and inferred instances."],
-          ["Quarantine & Provenance Isolation", "Isolates data that fails validation, with its provenance, from trusted facts."],
-          ["Materializer Engine", "Materializes instances ready for validation."],
-          ["SHACL Validator & Audit Stamping", "Gate-checks data against SHACL schemas, then applies audit stamps."]
-        ],
-        notes: [
-          { h: "Key Services", cls: "do", items: ["Mapping & Ingestion Service", "ABox Instance Store (asserted & inferred)", "Quarantine & Provenance Isolation", "Materializer Engine", "SHACL Validator & Audit Stamping"] },
-          { h: "Core Principle: Fast, Validated Facts", items: ["Real-time data ingestion enforced by deterministic SHACL constraints and validation gates."] }
-        ]
-      },
-      {
-        id: "meaning", n: 4, title: "Meaning Plane", tag: "Slow, governed", short: "The authoritative repository of business meaning.",
+        id: "meaning", n: 1, title: "Meaning Plane", tag: "Slow, governed", short: "The authoritative repository of business meaning.",
         def: "The authoritative repository of business meaning. Curated by domain archivists and stewards, where concepts are authored, validated, evaluated and versioned before pinning.",
         where: "The foundation of the stack. Everything above it relies on meaning that humans have approved.",
         cap: "Five services carry a concept from authoring to a pinned release.",
@@ -1267,6 +1220,53 @@
           { h: "Key Services", cls: "do", items: ["Official Archivist & Stewardship", "Authoring & Change Service", "Registry & Release Service", "Reasoning (TBox) & Validation", "Evaluation & Consistency Service"] },
           { h: "Core Principle: Slow, Governed Meaning", items: ["Humans define and approve vocabulary once; machines never guess semantic truth."] }
         ]
+      },
+      {
+        id: "facts", n: 2, title: "Facts Plane", tag: "Fast, validated", short: "High-throughput ingestion, gate-checked with SHACL.",
+        def: "The high-throughput operational ingestion pipeline. Raw enterprise data is mapped into instances (ABox), materialized, and gate-checked with SHACL schemas before receiving audit stamps.",
+        where: "Above the Meaning Plane and below the Policy Plane. It holds operational data that is validated against governed meaning.",
+        cap: "Five services take raw data to validated, audit-stamped instances.",
+        cols: 2, blocks: [
+          ["Mapping & Ingestion Service", "Maps raw enterprise data into instances (ABox)."],
+          ["ABox Instance Store (asserted & inferred)", "Stores both asserted and inferred instances."],
+          ["Quarantine & Provenance Isolation", "Isolates data that fails validation, with its provenance, from trusted facts."],
+          ["Materializer Engine", "Materializes instances ready for validation."],
+          ["SHACL Validator & Audit Stamping", "Gate-checks data against SHACL schemas, then applies audit stamps."]
+        ],
+        notes: [
+          { h: "Key Services", cls: "do", items: ["Mapping & Ingestion Service", "ABox Instance Store (asserted & inferred)", "Quarantine & Provenance Isolation", "Materializer Engine", "SHACL Validator & Audit Stamping"] },
+          { h: "Core Principle: Fast, Validated Facts", items: ["Real-time data ingestion enforced by deterministic SHACL constraints and validation gates."] }
+        ]
+      },
+      {
+        id: "policy", n: 3, title: "Policy Plane", tag: "Security & audit", short: "Access control, regulatory boundaries, immutable logging.",
+        def: "Fine-grained security, regulatory boundaries and immutable execution logging. It ensures agents only touch authorized slices of data and generates tamper-proof PROV-O audit receipts.",
+        where: "Between the Facts Plane and the Agent Plane. Every read, write and inference is bounded by policy.",
+        cap: "Four services decide what an agent may touch and record everything it does.",
+        cols: 2, blocks: [
+          ["Policy & Access Service (RBAC / ABAC)", "Role- and attribute-based access control that limits agents to authorized slices of data."],
+          ["Semantic Labels & Security Bundles", "Labels attached to meaning and data, grouped into bundles that policy can enforce."],
+          ["Action Layer & Real-time Action Log", "The layer through which agents act, with each action logged as it happens."],
+          ["Audit & PROV-O Receipt Service", "Produces tamper-proof PROV-O audit receipts for reads, writes and inferences."]
+        ],
+        notes: [
+          { h: "Key Services", cls: "do", items: ["Policy & Access Service (RBAC / ABAC)", "Semantic Labels & Security Bundles", "Action Layer & Real-time Action Log", "Audit & PROV-O Receipt Service"] },
+          { h: "Core Principle: Security & Audit", items: ["Every read, write and inference is bounded by policy and leaves an immutable PROV-O receipt."] }
+        ]
+      },
+      {
+        id: "agent", n: 4, title: "Agent Plane", tag: "Grounding & execution", short: "Where agents converse and act: grounding, context and plan checks.",
+        def: "The runtime interface where enterprise AI agents converse and execute. It brokers context, resolves concepts, validates plans, and closes the loop by feeding failures back into draft change sets.",
+        where: "The top of the stack. It reads governed meaning, validated facts and policy, and sends failures back down the feedback loop.",
+        cap: "Five services take an agent from a user question to a grounded, checked action.",
+        cols: 2, blocks: [
+          ["Resolution Service (lexical + vector)", "Resolves what a user or agent says to the governed concepts it refers to, combining lexical and vector matching."],
+          ["Context Broker & Token Budgeter", "Brokers the context an agent receives and keeps it within a token budget."],
+          ["Grounding (evidence & plan checks)", "Checks that evidence supports an answer and that a proposed plan holds up before the agent acts."],
+          ["API Gateway, SPARQL & MCP endpoints", "The entry points through which agents and applications reach the stack."],
+          ["Continuous Feedback Backlog", "Collects failures and unmapped queries and returns them as draft change sets. See the feedback loop."]
+        ],
+        notes: [{ h: "Key Services", cls: "do", items: ["Resolution Service (lexical + vector)", "Context Broker & Token Budgeter", "Grounding (evidence & plan checks)", "API Gateway, SPARQL & MCP endpoints", "Continuous Feedback Backlog"] }]
       },
       {
         id: "loop", n: 5, title: "Continuous feedback loop", tag: "Failures become change sets", short: "Failures and unmapped queries return as draft change sets.",
@@ -1294,7 +1294,7 @@
 
     /* Landing Diagram with Dark/Light Adaptive SVG */
     function landing() {
-      const rows = ["agent", "policy", "facts", "meaning"];
+      const rows = ["meaning", "facts", "policy", "agent"];
       const isDark = document.documentElement.classList.contains("dark");
       
       const textColor = isDark ? "#f8fafc" : "#0f172a";
@@ -1302,7 +1302,7 @@
       const shortColor = isDark ? "#94a3b8" : "#64748b";
       const loopColor = isDark ? "#f43f5e" : "#ef4444";
 
-      let s = `<svg viewBox="0 0 700 420" role="img" aria-label="Four stacked planes: Agent, Policy, Facts, Meaning, with continuous feedback arrow">`;
+      let s = `<svg viewBox="0 0 700 420" role="img" aria-label="Four stacked planes: Meaning, Facts, Policy, Agent, with continuous feedback arrow">`;
       s += `<defs>
         <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
           <path d="M0 0L10 5L0 10z" fill="${loopColor}"/>
@@ -1325,9 +1325,9 @@
       });
 
       s += `<g class="fb pl" data-id="loop" tabindex="0" role="button" aria-label="Open continuous feedback loop">
-        <path d="M594 57 H646 V365 H596" fill="none" stroke="${loopColor}" stroke-width="3.5" marker-end="url(#ah)" stroke-dasharray="none"/>
-        <path d="M634 40 V380" stroke="transparent" stroke-width="32" fill="none"/>
-        <text transform="translate(670 210) rotate(90)" text-anchor="middle" font-size="12.5" font-weight="700" fill="${loopColor}" font-family="var(--font-mono)" letter-spacing="0.05em">CONTINUOUS FEEDBACK</text>
+        <path d="M594 357 H646 V57 H596" fill="none" stroke="${loopColor}" stroke-width="3.5" marker-end="url(#ah)" stroke-dasharray="none"/>
+        <path d="M634 380 V40" stroke="transparent" stroke-width="32" fill="none"/>
+        <text transform="translate(670 210) rotate(-90)" text-anchor="middle" font-size="12.5" font-weight="700" fill="${loopColor}" font-family="var(--font-mono)" letter-spacing="0.05em">CONTINUOUS FEEDBACK</text>
       </g>`;
 
       $("map").innerHTML = s + `</svg>`;
