@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth" dir="ltr">
+
 <head>
   <!-- Theme initialization script - runs before page renders to prevent flash -->
   <script>
@@ -29,9 +30,11 @@
 
   <!-- SEO Metadata -->
   <title>Open AGI Stack - Semantics | Four Planes &amp; Continuous Feedback Loop</title>
-  <meta name="description" content="Explore Open AGI Stack Semantics: The 4-plane enterprise AI architecture (Meaning Plane, Facts Plane, Policy Plane, Agent Plane) with continuous feedback loop. Deterministic SHACL validation, PROV-O audit receipts, and human-governed semantic intelligence.">
+  <meta name="description"
+    content="Explore Open AGI Stack Semantics: The 4-plane enterprise AI architecture (Meaning Plane, Facts Plane, Policy Plane, Agent Plane) with continuous feedback loop. Deterministic SHACL validation, PROV-O audit receipts, and human-governed semantic intelligence.">
   <meta name="author" content="Dr. Amit Puri">
-  <meta name="keywords" content="Artificial Intelligence, Generative AI, Amit Puri, Open AGI Stack, Semantics, Semantic Intelligence, Four Planes, Meaning Plane, Facts Plane, Policy Plane, Agent Plane, SHACL Validator, PROV-O, ABox, TBox, Continuous Feedback Loop, LLM Grounding, AI Architecture, Artificial General Intelligence, Your Codes Reflect">
+  <meta name="keywords"
+    content="Artificial Intelligence, Generative AI, Amit Puri, Open AGI Stack, Semantics, Semantic Intelligence, Four Planes, Meaning Plane, Facts Plane, Policy Plane, Agent Plane, SHACL Validator, PROV-O, ABox, TBox, Continuous Feedback Loop, LLM Grounding, AI Architecture, Artificial General Intelligence, Your Codes Reflect">
   <link rel="canonical" href="https://openagistack-org.github.io/">
 
   <!-- Privacy and Security Headers -->
@@ -42,7 +45,8 @@
   <!-- Open Graph / Social Media Meta Tags -->
   <meta property="og:site_name" content="Open AGI Stack">
   <meta property="og:title" content="Open AGI Stack - Semantics | Four Planes &amp; Continuous Feedback Loop">
-  <meta property="og:description" content="Explore Open AGI Stack - Semantics: The 4-plane enterprise AI architecture with deterministic SHACL validation, PROV-O audit receipts, and human-governed semantic intelligence.">
+  <meta property="og:description"
+    content="Explore Open AGI Stack - Semantics: The 4-plane enterprise AI architecture with deterministic SHACL validation, PROV-O audit receipts, and human-governed semantic intelligence.">
   <meta property="og:image" content="https://amitpuri.github.io/artifacts/assets/images/agi-logo-fb.jpg">
   <meta property="og:image:secure_url" content="https://amitpuri.github.io/artifacts/assets/images/agi-logo-fb.jpg">
   <meta property="og:image:alt" content="Open AGI Stack Semantics - Four Planes Architecture">
@@ -54,7 +58,8 @@
   <meta name="twitter:site" content="@openagistack">
   <meta name="twitter:creator" content="@openagistack">
   <meta name="twitter:title" content="Open AGI Stack - Semantics | Four Planes &amp; Continuous Feedback Loop">
-  <meta name="twitter:description" content="Explore Open AGI Stack Semantics: The 4-plane enterprise AI architecture with continuous feedback, SHACL gates, and PROV-O provenance.">
+  <meta name="twitter:description"
+    content="Explore Open AGI Stack Semantics: The 4-plane enterprise AI architecture with continuous feedback, SHACL gates, and PROV-O provenance.">
   <meta name="twitter:image" content="https://amitpuri.github.io/artifacts/assets/images/agi-logo-fb.jpg">
   <meta name="twitter:image:alt" content="Open AGI Stack - Semantics">
   <meta name="twitter:url" content="https://openagistack-org.github.io/">
@@ -66,7 +71,9 @@
   <!-- Google Fonts: Inter, Rubik, and IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
 
   <!-- Icon Libraries: FontAwesome, Bootstrap Icons, Unicons, Material Design Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -121,7 +128,7 @@
   </script>
 
   <style>
-    /* CSS Variables matching OpenAGI Slate & Orange Design System */
+    /* CSS Variables matching Open AGI Slate & Orange Design System */
     :root {
       --bg-page: #f8fafc;
       --bg-surface: #ffffff;
@@ -177,8 +184,16 @@
       --svg-text-primary: #f8fafc;
     }
 
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
     body {
       background: var(--bg-page);
       color: var(--text-main);
@@ -191,9 +206,22 @@
       transition: background-color 200ms ease, color 200ms ease;
     }
 
-    a { color: inherit; text-decoration: none; }
-    button { font: inherit; color: inherit; background: none; border: none; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
 
     /* Top Brand Bar & Global Nav */
     .top-header {
@@ -206,6 +234,7 @@
       z-index: 50;
       color: #ffffff;
     }
+
     .header-inner {
       max-width: 1280px;
       margin: 0 auto;
@@ -215,12 +244,14 @@
       align-items: center;
       gap: 16px;
     }
+
     .brand-group {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
+
     .brand-logo {
       font-weight: 700;
       font-size: 20px;
@@ -230,6 +261,7 @@
       gap: 6px;
       color: #ffffff;
     }
+
     .brand-badge {
       display: inline-flex;
       align-items: center;
@@ -246,16 +278,19 @@
       font-family: var(--font-mono);
       transition: all 180ms ease;
     }
+
     .brand-badge:hover {
       background: rgba(234, 88, 12, 0.28);
       border-color: #ea580c;
       color: #fb923c;
     }
+
     .header-actions {
       display: flex;
       align-items: center;
       gap: 10px;
     }
+
     .header-btn {
       display: inline-flex;
       align-items: center;
@@ -269,17 +304,20 @@
       border: 1px solid rgba(255, 255, 255, 0.15);
       color: #f8fafc;
     }
+
     .header-btn:hover {
       background: var(--accent);
       border-color: var(--accent);
       color: #ffffff;
       box-shadow: 0 4px 12px var(--accent-glow);
     }
+
     .header-btn.accent {
       background: var(--accent);
       border-color: var(--accent);
       color: #ffffff;
     }
+
     .header-btn.accent:hover {
       background: var(--accent-hover);
     }
@@ -293,6 +331,7 @@
       position: relative;
       overflow: hidden;
     }
+
     .hero-banner::before {
       content: "";
       position: absolute;
@@ -304,6 +343,7 @@
       background: radial-gradient(circle, rgba(234, 88, 12, 0.12) 0%, transparent 70%);
       pointer-events: none;
     }
+
     .hero-inner {
       max-width: 1240px;
       margin: 0 auto;
@@ -314,6 +354,7 @@
       align-items: center;
       text-align: center;
     }
+
     .product_brand {
       display: flex;
       flex-direction: column;
@@ -321,6 +362,7 @@
       margin: 0 0 24px;
       text-align: center;
     }
+
     .product_brand__name {
       margin: 0 0 10px;
       font-size: clamp(30px, 4vw, 46px);
@@ -329,9 +371,11 @@
       letter-spacing: -0.02em;
       color: #ffffff;
     }
+
     html:not(.dark) .product_brand__name {
       color: #0f172a;
     }
+
     .product_brand__accent {
       background-image: linear-gradient(90deg, #818cf8 0%, #c084fc 100%);
       -webkit-background-clip: text;
@@ -339,6 +383,7 @@
       background-clip: text;
       color: transparent;
     }
+
     .product_brand__tagline {
       display: flex;
       align-items: center;
@@ -350,6 +395,7 @@
       letter-spacing: 0.01em;
       color: #94a3b8;
     }
+
     .product_brand__tagline::before,
     .product_brand__tagline::after {
       content: "";
@@ -358,9 +404,11 @@
       flex-shrink: 0;
       background-image: linear-gradient(90deg, transparent, #818cf8);
     }
+
     .product_brand__tagline::after {
       background-image: linear-gradient(90deg, #818cf8, transparent);
     }
+
     .product_brand__badge {
       display: inline-flex;
       align-items: center;
@@ -380,6 +428,7 @@
       transition: all 180ms ease;
       cursor: pointer;
     }
+
     .product_brand__badge::before {
       content: "";
       width: 7px;
@@ -389,24 +438,29 @@
       background-color: #c084fc;
       box-shadow: 0 0 0 3px rgba(192, 132, 252, 0.25);
     }
+
     .product_brand__badge:hover {
       background-color: rgba(139, 92, 246, 0.22);
       border-color: rgba(192, 132, 252, 0.7);
       color: #e9d5ff;
       box-shadow: 0 4px 16px rgba(139, 92, 246, 0.25);
     }
+
     html:not(.dark) .product_brand__tagline {
       color: #475569;
     }
+
     html:not(.dark) .product_brand__badge {
       color: #7c3aed;
       border-color: rgba(124, 58, 237, 0.35);
       background-color: rgba(124, 58, 237, 0.08);
     }
+
     html:not(.dark) .product_brand__badge::before {
       background-color: #7c3aed;
       box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.18);
     }
+
     .eyebrow-chip {
       display: inline-flex;
       align-items: center;
@@ -423,11 +477,13 @@
       margin-bottom: 14px;
       transition: all 180ms ease;
     }
+
     .eyebrow-chip:hover {
       background: rgba(234, 88, 12, 0.25);
       border-color: #ea580c;
       color: #fdba74;
     }
+
     .hero-title {
       font-size: clamp(28px, 3.8vw, 44px);
       font-weight: 700;
@@ -435,11 +491,13 @@
       margin: 0 0 12px;
       letter-spacing: -0.02em;
     }
+
     .hero-title .gradient-text {
       background: linear-gradient(135deg, #ffffff 40%, #fdba74 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+
     .hero-subtitle {
       font-size: clamp(15px, 1.3vw, 18px);
       color: #94a3b8;
@@ -448,6 +506,7 @@
       line-height: 1.6;
       text-align: center;
     }
+
     .rotating-bar {
       display: flex;
       align-items: center;
@@ -457,7 +516,10 @@
       color: #cbd5e1;
       font-style: italic;
     }
-    .rotating-bar i { color: #f97316; }
+
+    .rotating-bar i {
+      color: #f97316;
+    }
 
     /* Main Container */
     .wrap {
@@ -467,7 +529,10 @@
       width: 100%;
       flex: 1;
     }
-    [hidden] { display: none !important; }
+
+    [hidden] {
+      display: none !important;
+    }
 
     /* Landing Grid Layout */
     .landing-grid {
@@ -487,12 +552,14 @@
       box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.15);
       position: relative;
     }
+
     .sheet svg {
       width: 100%;
       height: auto;
       display: block;
       font-family: var(--font-body);
     }
+
     .hint {
       display: flex;
       align-items: center;
@@ -503,32 +570,49 @@
       padding-top: 10px;
       border-top: 1px solid var(--line);
     }
-    .hint i { color: var(--accent); }
+
+    .hint i {
+      color: var(--accent);
+    }
 
     /* Interactive SVG diagram styles */
-    .pl, .blk { cursor: pointer; outline: none; }
-    .pl rect.bg, .blk rect {
+    .pl,
+    .blk {
+      cursor: pointer;
+      outline: none;
+    }
+
+    .pl rect.bg,
+    .blk rect {
       fill: var(--svg-plane-bg);
       stroke: var(--svg-plane-stroke);
       stroke-width: 1.5;
       rx: 10;
       transition: all 180ms ease;
     }
-    .pl:hover rect.bg, .pl:focus-visible rect.bg {
+
+    .pl:hover rect.bg,
+    .pl:focus-visible rect.bg {
       fill: var(--svg-plane-hover-bg);
       stroke: var(--svg-plane-hover-stroke);
       stroke-width: 2.5;
     }
-    .blk:hover rect, .blk:focus-visible rect, .blk.sel rect {
+
+    .blk:hover rect,
+    .blk:focus-visible rect,
+    .blk.sel rect {
       fill: var(--accent-soft);
       stroke: var(--accent);
       stroke-width: 2.5;
     }
+
     .fb path {
       cursor: pointer;
       transition: stroke-width 180ms ease, stroke 180ms ease;
     }
-    .fb:hover path, .fb:focus-visible path {
+
+    .fb:hover path,
+    .fb:focus-visible path {
       stroke-width: 5;
       stroke: var(--loop-hover);
     }
@@ -539,12 +623,14 @@
       flex-direction: column;
       gap: 12px;
     }
+
     .index-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 4px;
     }
+
     .index h2 {
       font-size: 17px;
       font-weight: 700;
@@ -554,6 +640,7 @@
       align-items: center;
       gap: 8px;
     }
+
     .index-badge {
       font-family: var(--font-mono);
       font-size: 11px;
@@ -563,11 +650,13 @@
       color: var(--accent);
       border: 1px solid var(--accent);
     }
+
     #cards {
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
+
     .card {
       display: grid;
       grid-template-columns: 38px minmax(0, 1fr) 20px;
@@ -582,16 +671,19 @@
       cursor: pointer;
       transition: all 180ms cubic-bezier(0.4, 0, 0.2, 1);
     }
+
     .card:hover {
       border-color: var(--accent);
       background: var(--accent-soft);
       transform: translateY(-2px);
       box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
     }
+
     .card:focus-visible {
       border-color: var(--accent);
       box-shadow: 0 0 0 3px var(--accent-glow);
     }
+
     .num {
       width: 36px;
       height: 36px;
@@ -605,10 +697,12 @@
       font-weight: 700;
       box-shadow: 0 2px 8px var(--accent-glow);
     }
+
     .num.loop {
       background: var(--loop);
       box-shadow: 0 2px 8px rgba(239, 68, 68, 0.35);
     }
+
     .card strong {
       display: block;
       font-weight: 700;
@@ -616,6 +710,7 @@
       line-height: 1.3;
       color: var(--text-main);
     }
+
     .card small {
       display: block;
       color: var(--text-muted);
@@ -623,11 +718,13 @@
       line-height: 1.4;
       margin-top: 2px;
     }
+
     .chev {
       color: var(--text-faint);
       font-size: 20px;
       transition: transform 180ms ease, color 180ms ease;
     }
+
     .card:hover .chev {
       color: var(--accent);
       transform: translateX(3px);
@@ -639,6 +736,7 @@
       padding-top: 36px;
       border-top: 1px solid var(--line);
     }
+
     .principles-head {
       display: flex;
       align-items: center;
@@ -647,6 +745,7 @@
       flex-wrap: wrap;
       gap: 10px;
     }
+
     .principles h2 {
       font-size: 22px;
       font-weight: 700;
@@ -656,11 +755,13 @@
       align-items: center;
       gap: 10px;
     }
+
     .pgrid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 16px;
     }
+
     .pgrid div {
       background: var(--bg-surface-elevated);
       border: 1px solid var(--line-subtle);
@@ -669,19 +770,23 @@
       padding: 18px 18px;
       transition: transform 180ms ease, border-color 180ms ease;
     }
+
     .pgrid div:hover {
       transform: translateY(-2px);
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
     }
+
     .pgrid div.loop {
       border-top-color: var(--loop);
     }
+
     .pgrid h3 {
       font-size: 16px;
       font-weight: 700;
       margin: 0 0 6px;
       color: var(--text-main);
     }
+
     .pgrid p {
       margin: 0;
       font-size: 14px;
@@ -700,6 +805,7 @@
       padding-bottom: 16px;
       border-bottom: 1px solid var(--line);
     }
+
     .btn {
       background: var(--bg-surface-elevated);
       border: 1px solid var(--line-subtle);
@@ -714,12 +820,17 @@
       color: var(--text-main);
       transition: all 180ms ease;
     }
+
     .btn:hover {
       border-color: var(--accent);
       background: var(--accent-soft);
       color: var(--accent);
     }
-    .stepper { display: flex; gap: 8px; }
+
+    .stepper {
+      display: flex;
+      gap: 8px;
+    }
 
     .dhead {
       display: grid;
@@ -732,12 +843,14 @@
       border-radius: 14px;
       padding: 24px;
     }
+
     .dhead .num {
       width: 56px;
       height: 56px;
       font-size: 26px;
       border-radius: 14px;
     }
+
     .dhead .eyebrow {
       font-family: var(--font-mono);
       font-size: 12px;
@@ -747,6 +860,7 @@
       margin: 0 0 6px;
       font-weight: 600;
     }
+
     .dhead h1 {
       font-size: clamp(26px, 3.2vw, 36px);
       font-weight: 700;
@@ -754,6 +868,7 @@
       color: var(--text-main);
       line-height: 1.2;
     }
+
     .def {
       font-size: 17px;
       max-width: 72ch;
@@ -761,6 +876,7 @@
       color: var(--text-main);
       line-height: 1.6;
     }
+
     .analogy {
       margin: 12px 0 0;
       padding: 10px 16px;
@@ -770,6 +886,7 @@
       max-width: 70ch;
       font-size: 15px;
     }
+
     .where {
       color: var(--text-muted);
       font-size: 14.5px;
@@ -784,18 +901,24 @@
       gap: 28px;
       align-items: start;
     }
+
     .figcol {
       display: flex;
       flex-direction: column;
       gap: 16px;
       min-width: 0;
     }
-    .figure { margin: 0; }
+
+    .figure {
+      margin: 0;
+    }
+
     .figure figcaption {
       font-size: 13.5px;
       color: var(--text-muted);
       padding: 10px 6px 2px;
     }
+
     .panel {
       background: var(--bg-surface-elevated);
       border: 1px solid var(--line-subtle);
@@ -803,6 +926,7 @@
       border-radius: 12px;
       padding: 16px 20px;
     }
+
     .panel .eyebrow {
       font-family: var(--font-mono);
       font-size: 11px;
@@ -812,12 +936,14 @@
       margin: 0 0 4px;
       font-weight: 600;
     }
+
     .panel h2 {
       font-size: 18px;
       font-weight: 700;
       margin: 0 0 8px;
       color: var(--text-main);
     }
+
     .panel p:last-child {
       margin: 0;
       color: var(--text-muted);
@@ -830,18 +956,21 @@
       flex-direction: column;
       gap: 16px;
     }
+
     .note {
       background: var(--bg-surface-elevated);
       border: 1px solid var(--line-subtle);
       border-radius: 12px;
       padding: 18px 20px;
     }
+
     .note h2 {
       font-size: 16px;
       font-weight: 700;
       margin: 0 0 10px;
       color: var(--text-main);
     }
+
     .note ul {
       margin: 0;
       padding-left: 20px;
@@ -849,15 +978,22 @@
       flex-direction: column;
       gap: 8px;
     }
+
     .note li {
       font-size: 14.5px;
       line-height: 1.5;
       color: var(--text-muted);
     }
-    .note.do { border-left: 4px solid var(--accent); }
-    .note.fail { border-left: 4px solid var(--loop); }
 
-    /* Footer matching OpenAGI Stack web/dist style */
+    .note.do {
+      border-left: 4px solid var(--accent);
+    }
+
+    .note.fail {
+      border-left: 4px solid var(--loop);
+    }
+
+    /* Footer matching Open AGI Stack web/dist style */
     .site-footer {
       background: #0f172a;
       color: #94a3b8;
@@ -865,6 +1001,7 @@
       padding: 40px 20px 32px;
       margin-top: 60px;
     }
+
     .footer-inner {
       max-width: 1280px;
       margin: 0 auto;
@@ -873,23 +1010,39 @@
       gap: 24px;
       align-items: center;
     }
+
     .footer-brand {
       grid-column: span 12;
       text-align: center;
     }
+
     @media (min-width: 768px) {
-      .footer-brand { grid-column: span 3; text-align: left; }
-      .footer-center { grid-column: span 6; text-align: center; }
-      .footer-social { grid-column: span 3; text-align: right; }
+      .footer-brand {
+        grid-column: span 3;
+        text-align: left;
+      }
+
+      .footer-center {
+        grid-column: span 6;
+        text-align: center;
+      }
+
+      .footer-social {
+        grid-column: span 3;
+        text-align: right;
+      }
     }
+
     .footer-center {
       grid-column: span 12;
       text-align: center;
     }
+
     .footer-social {
       grid-column: span 12;
       text-align: center;
     }
+
     .footer-logo {
       font-size: 20px;
       font-weight: 700;
@@ -898,6 +1051,7 @@
       align-items: center;
       gap: 6px;
     }
+
     .footer-social-list {
       display: flex;
       gap: 8px;
@@ -906,9 +1060,13 @@
       padding: 0;
       margin: 0;
     }
+
     @media (min-width: 768px) {
-      .footer-social-list { justify-content: flex-end; }
+      .footer-social-list {
+        justify-content: flex-end;
+      }
     }
+
     .social-btn {
       width: 36px;
       height: 36px;
@@ -920,6 +1078,7 @@
       color: #94a3b8;
       transition: all 180ms ease;
     }
+
     .social-btn:hover {
       background: var(--accent);
       border-color: var(--accent);
@@ -934,6 +1093,7 @@
       right: 14px;
       z-index: 100;
     }
+
     .theme-toggle-btn {
       width: 44px;
       height: 44px;
@@ -947,12 +1107,16 @@
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
       transition: all 180ms ease;
     }
+
     .theme-toggle-btn:hover {
       border-color: var(--accent);
       color: var(--accent);
       transform: scale(1.08);
     }
-    .theme-toggle-btn i { font-size: 19px; }
+
+    .theme-toggle-btn i {
+      font-size: 19px;
+    }
 
     #back-to-top {
       position: fixed;
@@ -973,25 +1137,41 @@
       transition: all 200ms ease;
       z-index: 100;
     }
+
     #back-to-top.show {
       opacity: 1;
       visibility: visible;
     }
+
     #back-to-top:hover {
       background: var(--accent-hover);
       transform: translateY(-3px);
     }
 
     @media (max-width: 900px) {
-      .landing-grid, .detail-grid { grid-template-columns: minmax(0, 1fr); }
+
+      .landing-grid,
+      .detail-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
     }
+
     @media (max-width: 540px) {
-      .header-actions { display: none; }
-      .dhead { grid-template-columns: minmax(0, 1fr); }
-      .wrap { padding: 20px 14px 40px; }
+      .header-actions {
+        display: none;
+      }
+
+      .dhead {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .wrap {
+        padding: 20px 14px 40px;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <!-- Top Sticky Navigation Bar -->
@@ -999,16 +1179,18 @@
     <div class="header-inner">
       <div class="brand-group">
         <a href="https://www.openagistack.com/" class="brand-logo" title="Open AGI Stack Home">
-          <span>Open <span style="color: #4ade80;">A</span><span style="color: #60a5fa;">G</span><span style="color: #f87171;">I</span></span>
+          <span>Open <span style="color: #4ade80;">A</span><span style="color: #60a5fa;">G</span><span
+              style="color: #f87171;">I</span></span>
           <span style="font-weight: 300; opacity: 0.85;">Stack</span>
         </a>
-        <a href="https://semantics.openagistack.com/landing" target="_blank" class="brand-badge" title="Open AGI Stack - Semantics">
+        <a href="https://semantics.openagistack.com/landing" target="_blank" class="brand-badge"
+          title="Open AGI Stack - Semantics">
           <i class="mdi mdi-cube-outline"></i> Open AGI Stack - Semantics
         </a>
       </div>
 
       <div class="header-actions">
-        <a href="https://go.openagi.news" target="_blank" class="header-btn" title="OpenAGI News">
+        <a href="https://go.openagi.news" target="_blank" class="header-btn" title="Open AGI News">
           <i class="mdi mdi-newspaper"></i> News
         </a>
         <a href="https://go.openagistack.com" target="_blank" class="header-btn" title="Open AGI Stack">
@@ -1032,16 +1214,19 @@
           Open AGI Stack <span class="product_brand__accent">Semantics</span>
         </h1>
         <p class="product_brand__tagline">Intelligence into the products</p>
-        <a href="https://semantics.openagistack.com/landing" target="_blank" class="product_brand__badge" title="Open AGI Stack - Semantics">
+        <a href="https://semantics.openagistack.com/landing" target="_blank" class="product_brand__badge"
+          title="Open AGI Stack - Semantics">
           THE SEMANTIC INTELLIGENCE FOR ENTERPRISE AI
         </a>
       </div>
       <p class="hero-subtitle">
-        Enterprise AI stalls on meaning, not model quality. Open AGI Stack Semantics turns human-written policies, glossaries, and schemas into verified semantic intelligence that autonomous agents can verify, cite, and run.
+        Enterprise AI stalls on meaning, not model quality. Open AGI Stack Semantics turns human-written policies,
+        glossaries, and schemas into verified semantic intelligence that autonomous agents can verify, cite, and run.
       </p>
       <div class="rotating-bar">
         <i class="mdi mdi-check-decagram"></i>
-        <span>Tagline: <strong>Open AGI - <span id="rotating-tagline" style="color: #fb923c;">Your Codes Reflect!</span></strong></span>
+        <span>Tagline: <strong>Open AGI - <span id="rotating-tagline" style="color: #fb923c;">Your Codes
+              Reflect!</span></strong></span>
       </div>
     </div>
   </section>
@@ -1072,8 +1257,10 @@
       <!-- Principles Section -->
       <section class="principles">
         <div class="principles-head">
-          <h2><i class="mdi mdi-shield-crown-outline" style="color: var(--accent);"></i> Semantics Design Principles</h2>
-          <span style="font-size: 13.5px; color: var(--text-muted);">Deterministic Governance &amp; Grounded Execution</span>
+          <h2><i class="mdi mdi-shield-crown-outline" style="color: var(--accent);"></i> Semantics Design Principles
+          </h2>
+          <span style="font-size: 13.5px; color: var(--text-muted);">Deterministic Governance &amp; Grounded
+            Execution</span>
         </div>
         <div class="pgrid" id="pgrid"></div>
       </section>
@@ -1110,7 +1297,8 @@
           </figure>
 
           <section class="panel" aria-live="polite">
-            <p class="eyebrow"><i class="mdi mdi-information-outline"></i> Selected Service Block · Click any block above</p>
+            <p class="eyebrow"><i class="mdi mdi-information-outline"></i> Selected Service Block · Click any block
+              above</p>
             <h2 id="p-title"></h2>
             <p id="p-text"></p>
           </section>
@@ -1134,24 +1322,28 @@
     <i class="mdi mdi-arrow-up"></i>
   </button>
 
-  <!-- Site Footer matching OpenAGI Stack web/dist style -->
+  <!-- Site Footer matching Open AGI Stack web/dist style -->
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
         <a href="https://www.openagistack.com/" class="footer-logo">
-          <span>Open <span style="color: #4ade80;">A</span><span style="color: #60a5fa;">G</span><span style="color: #f87171;">I</span></span>
+          <span>Open <span style="color: #4ade80;">A</span><span style="color: #60a5fa;">G</span><span
+              style="color: #f87171;">I</span></span>
           <span style="font-weight: 300; opacity: 0.85;">Stack</span>
         </a>
       </div>
 
       <div class="footer-center">
         <p style="margin: 0; font-size: 14.5px;">
-          © 2026 Open AGI Stack. Built with <i class="mdi mdi-heart" style="color: #ea580c;"></i> by 
-          <a href="https://go.amitpuri.com/home" target="_blank" style="color: #ffffff; text-decoration: underline;">Dr. Amit Puri</a>.
+          © 2026 Open AGI Stack. Built with <i class="mdi mdi-heart" style="color: #ea580c;"></i> by
+          <a href="https://go.amitpuri.com/home" target="_blank" style="color: #ffffff; text-decoration: underline;">Dr.
+            Amit Puri</a>.
         </p>
         <div style="margin-top: 8px; font-size: 13px;">
-          <a href="https://www.openagistack.com/privacy" target="_blank" style="color: #94a3b8; margin-right: 16px;">Privacy Policy</a>
-          <a href="https://www.openagistack.com/terms" target="_blank" style="color: #94a3b8; margin-right: 16px;">Terms of Service</a>
+          <a href="https://www.openagistack.com/privacy" target="_blank"
+            style="color: #94a3b8; margin-right: 16px;">Privacy Policy</a>
+          <a href="https://www.openagistack.com/terms" target="_blank" style="color: #94a3b8; margin-right: 16px;">Terms
+            of Service</a>
           <a href="https://go.openagistack.com" target="_blank" style="color: #f97316;">Open AGI Stack</a>
         </div>
       </div>
@@ -1296,7 +1488,7 @@
     function landing() {
       const rows = ["meaning", "facts", "policy", "agent"];
       const isDark = document.documentElement.classList.contains("dark");
-      
+
       const textColor = isDark ? "#f8fafc" : "#0f172a";
       const tagColor = "#ea580c";
       const shortColor = isDark ? "#94a3b8" : "#64748b";
@@ -1517,4 +1709,5 @@
     });
   </script>
 </body>
+
 </html>
